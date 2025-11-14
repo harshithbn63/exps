@@ -1,0 +1,10 @@
+rho=1.225;
+R=40;
+A=pi*R^2;
+v=0:1:25;
+P_wind=0.5*rho*A.*(v.^3)/1000;
+plot(P_wind,'b','LineWidth',2);
+xlabel('Wind Speesd(m/s)');
+ylabel('Power in wind(kW)');
+title('Power Available in Wind vs Wind Speed');
+grid on;
